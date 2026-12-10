@@ -20,5 +20,5 @@
 <rect class="growx" style="animation-delay:200ms" x="6.0" y="128" width="362.7" height="3" rx="1.5" fill="#f0f6fc"/>
 <rect class="growx" style="animation-delay:280ms" x="370.7" y="128" width="50.5" height="3" rx="1.5" fill="#9198a1"/>
 <text x="6.0" y="148.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#656c76" font-weight="400" text-anchor="start">Swift 87% · JavaScript 13%</text>
-<text x="424.0" y="148.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#656c76" font-weight="400" text-anchor="end">updated Dec 8</text>
+<text x="424.0" y="148.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#656c76" font-weight="400" text-anchor="end">updated Dec 9</text>
 </svg>
