@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://cpldxx.github.io/cpldxx/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img src="./assets/hero-dark.svg" width="100%" alt="Sangwon Ji. Contribution graph and stats."></picture></a>
+<a href="https://cpldxx.github.io/cpldxx/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img src="./assets/hero-dark.svg" width="100%" alt="Sangwon Ji. I build AI tools that run on your own machine. Contribution graph and stats."></picture></a>
 </p>
 
 <p align="center">
