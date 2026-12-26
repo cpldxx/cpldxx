@@ -62,5 +62,5 @@
 <rect x="534" y="224" width="344" height="3" rx="1.5" fill="#eff2f5"/>
 <rect class="growx" style="animation-delay:620ms" x="534" y="224" width="12.4" height="3" rx="1.5" fill="#818b98"/>
 <line x1="2" y1="248" x2="878" y2="248" stroke="#d1d9e0"/>
-<text x="2.0" y="276.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#818b98" font-weight="400" text-anchor="start">best day 53 · Dec 7   ·   current streak 20d</text>
+<text x="2.0" y="276.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#818b98" font-weight="400" text-anchor="start">best day 53 · Dec 7   ·   current streak 0d</text>
 </svg>
